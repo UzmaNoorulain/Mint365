@@ -1,6 +1,6 @@
-# Save365
+# Mint365
 
-Save365 is a responsive, multi-user 365-day savings challenge. Save the amount that matches a day number (Day 14 = ₹14); completing all 365 days saves ₹66,795. The app uses plain HTML/CSS/JavaScript, an Express API, MongoDB/Mongoose, bcrypt password hashes, and JWT sessions in HTTP-only cookies.
+Mint365 is a responsive, multi-user 365-day savings challenge. Save the amount that matches a day number (Day 14 = ₹14); completing all 365 days saves ₹66,795. The app uses plain HTML/CSS/JavaScript, an Express API, MongoDB/Mongoose, bcrypt password hashes, and JWT sessions in HTTP-only cookies.
 
 ## Features
 
@@ -33,7 +33,7 @@ Deploy this repository as a Node web service on Render. Set the build command to
 - `NODE_ENV=production`
 - `MONGODB_URI` — Atlas connection string; allow the Render service to reach the cluster in Atlas Network Access.
 - `JWT_SECRET` — a unique random secret of at least 32 characters.
-- `FRONTEND_URL` — the exact public origin, for example `https://save365.example.com` (no trailing slash).
+- `FRONTEND_URL` — the exact public origin, for example `https://Mint365.example.com` (no trailing slash).
 - `CROSS_SITE_COOKIES=false` when the frontend and API are served from this same origin.
 - `SMTP_HOST`, `SMTP_PORT`, `SMTP_SECURE`, `SMTP_USER`, `SMTP_PASS`, `SMTP_FROM` — required for password recovery.
 

@@ -1,5 +1,173 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#20232e"><title>Your profile — Save365</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/dashboard.css"><link rel="stylesheet" href="css/responsive.css"></head><body data-page="profile"><div class="app-shell"><aside class="sidebar" id="sidebar"><a class="brand" href="index.html"><span class="brand-mark"><i class="fa-solid fa-seedling"></i></span><span>save<span class="brand-light">365</span></span></a><p class="nav-caption">YOUR SPACE</p><nav class="side-nav" aria-label="Main navigation"><a class="nav-link" href="index.html"><i class="fa-solid fa-house"></i><span>Dashboard</span></a><a class="nav-link active" href="profile.html"><i class="fa-regular fa-user"></i><span>Profile</span></a><a class="nav-link" href="history.html"><i class="fa-solid fa-clock-rotate-left"></i><span>Saving history</span></a></nav><div class="sidebar-bottom"><div class="sidebar-note"><i class="fa-regular fa-sun"></i><p>Every little bit<br>grows into something.</p></div><button class="nav-link nav-button" id="reset-challenge"><i class="fa-solid fa-arrow-rotate-left"></i><span>Reset challenge</span></button><button class="nav-link nav-button" data-logout><i class="fa-solid fa-arrow-right-from-bracket"></i><span>Log out</span></button><div class="side-user"><span class="avatar" data-avatar>✿</span><span class="user-meta"><strong data-user-name>Welcome</strong><small>Your savings journey</small></span></div></div></aside>
-<main class="main-content"><header class="topbar"><button class="icon-button menu-toggle" aria-label="Open navigation" aria-expanded="false"><i class="fa-solid fa-bars"></i></button><div class="breadcrumb">Your space <span>/</span> <strong>Profile</strong></div><a class="top-profile" href="profile.html"><span class="avatar small" data-avatar>✿</span><span data-user-name>Welcome</span><i class="fa-solid fa-chevron-down"></i></a></header><section class="page-intro"><span class="eyebrow">A SPACE THAT’S YOURS</span><h1>Your profile</h1><p>A little look at you and the progress you’re growing.</p></section>
-<section class="panel profile-card"><div class="profile-banner"><span class="profile-avatar" data-avatar>✿</span><div><span class="eyebrow">SAVE365 MEMBER</span><h2 data-user-name>Welcome</h2><p>Building a brighter tomorrow, one day at a time.</p></div></div><div class="profile-details"><div class="detail-block"><span class="detail-icon"><i class="fa-regular fa-envelope"></i></span><div><small>Email address</small><strong id="profile-email">—</strong></div></div><div class="detail-block"><span class="detail-icon"><i class="fa-regular fa-calendar"></i></span><div><small>Started your journey</small><strong id="profile-created">—</strong></div></div></div></section>
-<section class="profile-stats"><article class="panel profile-stat"><span class="stat-icon"><i class="fa-solid fa-indian-rupee-sign"></i></span><span class="stat-label">Total saved</span><strong data-stat="totalSaved">₹0</strong></article><article class="panel profile-stat"><span class="stat-icon pink-icon"><i class="fa-solid fa-check"></i></span><span class="stat-label">Days completed</span><strong><span data-stat="completedDaysCount">0</span> / 365</strong></article></section>
-<section class="panel account-actions"><div><h2>Account</h2><p>Your sign-in is protected with a secure, private session.</p></div><button class="button button-outline" data-logout><i class="fa-solid fa-arrow-right-from-bracket"></i> Log out</button></section><footer class="footer-note">Made with care for your brighter tomorrow <span>✿</span></footer></main></div><div class="sidebar-backdrop" id="sidebar-backdrop"></div><div class="modal-backdrop" id="reset-modal" hidden><section class="confirm-modal" role="dialog" aria-modal="true" aria-labelledby="reset-modal-title"><button class="modal-close icon-button" data-reset-close aria-label="Close"><i class="fa-solid fa-xmark"></i></button><span class="modal-flower"><i class="fa-solid fa-seedling"></i></span><span class="eyebrow">A MOMENT FOR YOURSELF</span><h2 id="reset-modal-title">Begin again, if you wish</h2><p>This will remove all completed days from your challenge. This can’t be undone. Are you sure?</p><div class="modal-actions"><button class="button button-quiet" data-reset-close>Not now</button><button class="button button-primary" id="confirm-reset">Reset my challenge <i class="fa-solid fa-rotate-left"></i></button></div></section></div><div id="toast-region" class="toast-region" aria-live="polite"></div><script src="js/config.js" defer></script><script src="js/main.js" defer></script><script src="js/profile.js" defer></script></body></html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#20232e" />
+    <title>Your profile — Mint365</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/dashboard.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body data-page="profile">
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar">
+        <a class="brand" href="index.html"
+          ><span class="brand-mark"><i class="fa-solid fa-seedling"></i></span
+          ><span>save<span class="brand-light">365</span></span></a
+        >
+        <p class="nav-caption">YOUR SPACE</p>
+        <nav class="side-nav" aria-label="Main navigation">
+          <a class="nav-link" href="index.html"
+            ><i class="fa-solid fa-house"></i><span>Dashboard</span></a
+          ><a class="nav-link active" href="profile.html"
+            ><i class="fa-regular fa-user"></i><span>Profile</span></a
+          ><a class="nav-link" href="history.html"
+            ><i class="fa-solid fa-clock-rotate-left"></i
+            ><span>Saving history</span></a
+          >
+        </nav>
+        <div class="sidebar-bottom">
+          <div class="sidebar-note">
+            <i class="fa-regular fa-sun"></i>
+            <p>Every little bit<br />grows into something.</p>
+          </div>
+          <button class="nav-link nav-button" id="reset-challenge">
+            <i class="fa-solid fa-arrow-rotate-left"></i
+            ><span>Reset challenge</span></button
+          ><button class="nav-link nav-button" data-logout>
+            <i class="fa-solid fa-arrow-right-from-bracket"></i
+            ><span>Log out</span>
+          </button>
+          <div class="side-user">
+            <span class="avatar" data-avatar>✿</span
+            ><span class="user-meta"
+              ><strong data-user-name>Welcome</strong
+              ><small>Your savings journey</small></span
+            >
+          </div>
+        </div>
+      </aside>
+      <main class="main-content">
+        <header class="topbar">
+          <button
+            class="icon-button menu-toggle"
+            aria-label="Open navigation"
+            aria-expanded="false">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+          <div class="breadcrumb">
+            Your space <span>/</span> <strong>Profile</strong>
+          </div>
+          <a class="top-profile" href="profile.html"
+            ><span class="avatar small" data-avatar>✿</span
+            ><span data-user-name>Welcome</span
+            ><i class="fa-solid fa-chevron-down"></i
+          ></a>
+        </header>
+        <section class="page-intro">
+          <span class="eyebrow">A SPACE THAT’S YOURS</span>
+          <h1>Your profile</h1>
+          <p>A little look at you and the progress you’re growing.</p>
+        </section>
+        <section class="panel profile-card">
+          <div class="profile-banner">
+            <span class="profile-avatar" data-avatar>✿</span>
+            <div>
+              <span class="eyebrow">SAVE365 MEMBER</span>
+              <h2 data-user-name>Welcome</h2>
+              <p>Building a brighter tomorrow, one day at a time.</p>
+            </div>
+          </div>
+          <div class="profile-details">
+            <div class="detail-block">
+              <span class="detail-icon"
+                ><i class="fa-regular fa-envelope"></i
+              ></span>
+              <div>
+                <small>Email address</small
+                ><strong id="profile-email">—</strong>
+              </div>
+            </div>
+            <div class="detail-block">
+              <span class="detail-icon"
+                ><i class="fa-regular fa-calendar"></i
+              ></span>
+              <div>
+                <small>Started your journey</small
+                ><strong id="profile-created">—</strong>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="profile-stats">
+          <article class="panel profile-stat">
+            <span class="stat-icon"
+              ><i class="fa-solid fa-indian-rupee-sign"></i></span
+            ><span class="stat-label">Total saved</span
+            ><strong data-stat="totalSaved">₹0</strong>
+          </article>
+          <article class="panel profile-stat">
+            <span class="stat-icon pink-icon"
+              ><i class="fa-solid fa-check"></i></span
+            ><span class="stat-label">Days completed</span
+            ><strong
+              ><span data-stat="completedDaysCount">0</span> / 365</strong
+            >
+          </article>
+        </section>
+        <section class="panel account-actions">
+          <div>
+            <h2>Account</h2>
+            <p>Your sign-in is protected with a secure, private session.</p>
+          </div>
+          <button class="button button-outline" data-logout>
+            <i class="fa-solid fa-arrow-right-from-bracket"></i> Log out
+          </button>
+        </section>
+        <footer class="footer-note">
+          Made with care for your brighter tomorrow <span>✿</span>
+        </footer>
+      </main>
+    </div>
+    <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+    <div class="modal-backdrop" id="reset-modal" hidden>
+      <section
+        class="confirm-modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="reset-modal-title">
+        <button
+          class="modal-close icon-button"
+          data-reset-close
+          aria-label="Close">
+          <i class="fa-solid fa-xmark"></i></button
+        ><span class="modal-flower"><i class="fa-solid fa-seedling"></i></span
+        ><span class="eyebrow">A MOMENT FOR YOURSELF</span>
+        <h2 id="reset-modal-title">Begin again, if you wish</h2>
+        <p>
+          This will remove all completed days from your challenge. This can’t be
+          undone. Are you sure?
+        </p>
+        <div class="modal-actions">
+          <button class="button button-quiet" data-reset-close>Not now</button
+          ><button class="button button-primary" id="confirm-reset">
+            Reset my challenge <i class="fa-solid fa-rotate-left"></i>
+          </button>
+        </div>
+      </section>
+    </div>
+    <div id="toast-region" class="toast-region" aria-live="polite"></div>
+    <script src="js/config.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/profile.js" defer></script>
+  </body>
+</html>
