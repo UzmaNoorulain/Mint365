@@ -1,0 +1,90 @@
+@media (max-width: 900px) {
+  .sidebar { width: 228px; }
+  .main-content { width: calc(100% - 228px); margin-left: 228px; padding-right: 23px; padding-left: 23px; }
+  .welcome-row { padding-right: 15px; padding-left: 15px; }
+  .hero-art { width: 40%; }
+  .stats-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .stat-card { min-height: 132px; }
+  .challenge-grid { grid-template-columns: repeat(10,minmax(0,1fr)); }
+}
+@media (max-width: 680px) {
+  .sidebar { z-index: 50; width: min(290px,84vw); transform: translateX(-105%); transition: transform .25s ease; }
+  .sidebar.open { transform: translateX(0); }
+  .sidebar-backdrop.open { position: fixed; z-index: 40; inset: 0; display: block; background: rgba(32,35,46,.45); }
+  .main-content { width: 100%; margin-left: 0; padding: 0 17px 25px; }
+  .topbar { height: 62px; }
+  .menu-toggle { display: grid; }
+  .breadcrumb { margin-right: auto; margin-left: 12px; font-size: 10px; }
+  .top-profile { gap: 5px; font-size: 0; }
+  .top-profile > i { display: none; }
+  .top-profile .avatar { font-size: 16px; }
+  .welcome-row { min-height: auto; padding: 32px 4px 22px; }
+  .welcome-copy h1 { font-size: 35px; }
+  .welcome-copy p { max-width: 210px; font-size: 11px; }
+  .welcome-copy .button { min-height: 38px; padding: 0 12px; font-size: 10px; }
+  .hero-art { width: 40%; height: 180px; margin-right: -15px; }
+  .art-caption { right: 0; bottom: 5px; font-size: 8px; }
+  .stats-grid { gap: 9px; }
+  .stat-card { min-height: 124px; padding: 12px; }
+  .stat-card > strong { font-size: 17px; }
+  .stat-card > small { font-size: 8px; }
+  .progress-panel { min-height: 160px; gap: 7px; padding: 18px 15px; }
+  .progress-copy h2 { font-size: 17px; }
+  .progress-copy > p { max-width: 230px; font-size: 9px; }
+  .progress-numbers { flex-wrap: wrap; gap: 5px; font-size: 8px; }
+  .progress-numbers > strong { font-size: 11px; }
+  .progress-numbers > span strong { font-size: 9px; }
+  .progress-ring { width: 78px; height: 78px; flex-basis: 78px; }
+  .progress-ring circle { stroke-width: 9; }
+  .ring-label strong { font-size: 14px; }
+  .ring-label span { font-size: 7px; }
+  .save-today { flex-direction: column; align-items: stretch; gap: 13px; padding: 15px; }
+  .save-today h2 { font-size: 14px; }
+  .save-today p { font-size: 9px; }
+  .save-amount-form { display: grid; grid-template-columns: 1fr auto; }
+  .save-amount-form input { width: 100%; }
+  .save-amount-form .button { padding: 0 11px; }
+  .challenge-section { padding-top: 26px; }
+  .section-heading { align-items: flex-start; }
+  .section-heading h2 { font-size: 18px; }
+  .section-heading p { max-width: 245px; font-size: 9px; line-height: 1.55; }
+  .section-heading > .text-link { margin-top: 19px; white-space: nowrap; font-size: 9px; }
+  .challenge-legend { gap: 9px; font-size: 8px; }
+  .grid-count { font-size: 8px; }
+  .challenge-grid { grid-template-columns: repeat(7,minmax(0,1fr)); gap: 5px; padding: 12px; }
+  .day-cell { border-radius: 6px; font-size: 9px; }
+  .history-panel { padding: 15px; }
+  .history-header { align-items: flex-start; }
+  .history-header h2 { font-size: 15px; }
+  .history-header p { max-width: 210px; font-size: 9px; }
+  .history-header .button { min-height: 34px; padding: 0 9px; font-size: 0; }
+  .history-header .button i { font-size: 12px; }
+  .history-table { min-width: 520px; }
+  .history-summary { gap: 8px; }
+  .history-total { gap: 9px; padding: 13px 11px; }
+  .history-total .stat-icon { width: 32px; height: 32px; font-size: 12px; }
+  .history-total strong { font-size: 15px; }
+  .history-total strong small { font-size: 9px; }
+  .profile-banner { min-height: 130px; gap: 13px; padding: 20px 17px; }
+  .profile-avatar { width: 57px; height: 57px; flex-basis: 57px; font-size: 28px; }
+  .profile-banner h2 { font-size: 20px; }
+  .profile-banner p { max-width: 220px; font-size: 9px; }
+  .profile-details { grid-template-columns: 1fr; gap: 14px; padding: 18px; }
+  .profile-stat { min-height: 110px; padding: 13px; }
+  .profile-stat > strong { font-size: 16px; }
+  .account-actions { padding: 16px; }
+  .account-actions p { max-width: 210px; line-height: 1.5; }
+  .account-actions .button { padding: 0 10px; font-size: 9px; }
+  .page-intro { padding: 32px 0 21px; }
+  .page-intro h1 { font-size: 29px; }
+  .page-intro p { font-size: 11px; }
+}
+@media (max-width: 380px) {
+  .main-content { padding-right: 12px; padding-left: 12px; }
+  .welcome-copy h1 { font-size: 31px; }
+  .hero-art { height: 150px; }
+  .stats-grid { gap: 7px; }
+  .stat-card { min-height: 116px; padding: 10px; }
+  .challenge-legend { gap: 6px; font-size: 7px; }
+  .challenge-grid { gap: 4px; padding: 9px; }
+}
